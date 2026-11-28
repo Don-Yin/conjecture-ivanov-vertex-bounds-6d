@@ -1,0 +1,47 @@
+⚠ [8712/8723] Replayed Primitive6D.LineIncidence
+warning: Primitive6D/LineIncidence.lean:73:8: automatically included section variable(s) unused in theorem `_private.Primitive6D.LineIncidence.0.Primitive6D.rank_sum`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Primitive6D/LineIncidence.lean:97:8: automatically included section variable(s) unused in theorem `_private.Primitive6D.LineIncidence.0.Primitive6D.zeros_sub`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8714/8723] Replayed Primitive6D.Box
+warning: Primitive6D/Box.lean:86:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Primitive6D/Box.lean:86:87: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8716/8723] Built Primitive6D.FacetRange (30s)
+✔ [8717/8723] Built Primitive6D.IncidenceBudget (31s)
+✔ [8718/8723] Built Primitive6D.Eleven (4.1s)
+✔ [8719/8723] Built Primitive6D.FacetBounds (7.2s)
+✔ [8720/8723] Built Primitive6D.Witnesses (7.0s)
+✔ [8721/8723] Built Primitive6D.ExactMaximum (3.9s)
+ℹ [8722/8723] Built Primitive6D (3.8s)
+info: Primitive6D.lean:38:0: 'Primitive6D.exactTenMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:39:0: 'Primitive6D.exactSixMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:40:0: 'Primitive6D.sixNoncube' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:41:0: 'Primitive6D.ivanovSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:42:0: 'Primitive6D.Example.tenSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:43:0: 'Primitive6D.Example.elevenSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:44:0: 'Primitive6D.rowFacetPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:45:0: 'Primitive6D.primitiveFacetRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:46:0: 'Primitive6D.noncubeRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:47:0: 'Primitive6D.affineCubeVertexCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:48:0: 'Primitive6D.primitiveCubeAttains64' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:49:0: 'Primitive6D.intervalBaseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:50:0: 'Primitive6D.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:51:0: 'Primitive6D.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:52:0: 'Primitive6D.fivePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:53:0: 'Primitive6D.hasDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:54:0: 'Primitive6D.boxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Primitive6D.lean:55:0: 'Primitive6D.smallSix' depends on axioms: [propext]
+info: Primitive6D.lean:56:0: 'Primitive6D.sixFromClassicalInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8723 jobs).

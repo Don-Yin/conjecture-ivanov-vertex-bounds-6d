@@ -1,0 +1,11 @@
+name = "primitive6d"
+version = "0.1.0"
+defaultTargets = ["Primitive6D"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Primitive6D"

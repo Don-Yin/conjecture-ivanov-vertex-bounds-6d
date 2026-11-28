@@ -1,0 +1,16 @@
+dimension,facets,upper_bound_theorem,maximal_positive_basis_is_cube
+4,5,5,False
+4,6,9,False
+4,7,14,False
+4,8,20,True
+5,6,6,False
+5,7,12,False
+5,8,20,False
+5,9,30,False
+5,10,42,True
+6,7,7,False
+6,8,16,False
+6,9,30,False
+6,10,50,False
+6,11,77,False
+6,12,112,True

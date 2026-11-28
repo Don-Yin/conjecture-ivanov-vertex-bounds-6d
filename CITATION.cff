@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+type: software
+version: '1.0.0'
+title: "Sharp vertex bounds for six-dimensional primitive polytopes"
+license: Apache-2.0
+message: >-
+  Please cite this software and the sources in docs/license-audit.md. Apache-2.0
+  applies to Don's code; CC-BY-4.0 applies to his original text, GIF and independently
+  generated witnesses and counting tables. Third-party terms are unchanged. See LICENSE.
+authors:
+  - family-names: Don
+abstract: "For bounded full-dimensional primitive intersections of halfspaces in real dimension six, Lean proves that the sharp noncube maximum is 48 vertices and the sharp ten-facet maximum is 44. Both statements include attaining examples. The eleven-facet value of 48 already follows from G. Blind and R. Blind (1980). The ten-facet proof bounds the number of vertices without enumerating the 34 combinatorial types counted in 1982."
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "primitive polytopes"
+  - "extreme points"
+  - "convex geometry"

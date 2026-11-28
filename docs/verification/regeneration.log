@@ -1,0 +1,5 @@
+c658c92405962c88dbf2d889156ed82a09645d5ae4262b28871ab6126e595ed4  certificates/cyclic-bounds.csv
+f536c2797a33501be110e3a796c8b6db6b7f6d391d854bca5b7dc196274478c8  certificates/patterns.csv
+eb9f4eb6cbc8d301b876d5c7add4828dbc0709c94f45d0b1c2818dce3f594819  certificates/sharp-example.json
+2021ed6c6a6a42b1b1e3bf217c712e89c46bf0cd2a7626c1107ec37bff5d00b6  certificates/ten-sharp.json
+Both witness files and both tables match byte for byte.
