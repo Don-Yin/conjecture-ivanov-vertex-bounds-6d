@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/figures/logo/banner.png" alt="" width="100%"></p>
 
-# Sharp vertex bounds for six-dimensional primitive polytopes
+# Ivanov’s vertex conjecture in 6d
 
 A primitive six-dimensional polytope that is not an affine cube has at most **48 vertices**. With exactly ten facets, the maximum is **44**. Both bounds are attained.
 
