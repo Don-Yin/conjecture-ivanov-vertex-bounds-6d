@@ -6,7 +6,7 @@ In this package a primitive body is a bounded intersection of halfspaces in real
 
 The [definition](../lean/Primitive6D/Challenge.lean) quantifies over real matrices and offsets; it does not assume an irredundant face list or a simple polytope. Boundedness of the original body rules out a nonzero direction $v$ with $Av\le 0$: starting at any feasible point, its entire ray would stay feasible. In contrast, deleting row $i$ **does** give such a direction for the remaining rows. [The recession proof](../lean/Primitive6D/Reduction.lean) normalizes an unbounded sequence and takes a limit on the unit sphere. Its limit satisfies $A_j v\le 0$ for $j\ne i$ and must have $A_i v>0$, or it would be a recession direction for the original body.
 
-Starting in the interior and following this direction until row $i$ becomes tight leaves every other row strict. This is the content of [`rowFacetPoint`](../lean/Primitive6D/FacetRange.lean). Near that point, an open patch of the supporting hyperplane belongs to the body. Thus each row defines a distinct facet, rather than a duplicate or a constraint tight only at a vertex.
+Starting in the interior and following this direction until row $i$ becomes tight leaves every other row strict. This is the content of [`rowFacetPoint`](../lean/Primitive6D/FacetRange.lean). Near that point, an open patch of the supporting hyperplane belongs to the body. Thus each row defines a distinct facet, rather than a duplicate or a constraint tight only at a vertex. Since v1.1.0 Lean proves the count itself: a primitive system with $m$ rows has exactly $m$ facets, where a facet is a maximal proper face of the set ([`encard_facets_body`](../bridge/IvanovSixBridge/Dictionary.lean)).
 
 ## The eleven-facet case is already implicit in the classical theory
 
@@ -41,3 +41,17 @@ For the attaining example, take all six coordinates $t,u,x_1,\dots,x_4$ nonnegat
 ### Verification
 
 All 17 local Lean modules were replayed with Lean and Mathlib 4.33.1 before and after the eleven-facet proof was changed. The types and `#print axioms` reports of all 77 pre-existing explicitly named source declarations matched. For `exactSixMaximum`, `exactTenMaximum` and both attaining witnesses the report is `[propext, Classical.choice, Quot.sound]` in both versions. These are the standard principles of propositional extensionality, classical choice and quotient soundness; no classification theorem is assumed. A separate exact determinant check of the ten-row example found 104 nonsingular systems among its 210 six-row subsystems. Exactly 44 had feasible solutions, all distinct. This last check concerns the example only.
+
+## The same maxima for polytopes as sets
+
+Added in v1.1.0. The theorems above quantify over systems of inequalities and call the number of rows the number of facets. The package [`bridge/`](../bridge/README.md) restates them with the definitions of the [high-dimensional package](https://github.com/Don-Yin/conjecture-ivanov-vertex-counterexamples/blob/e7476494d17c2d1a898c76ef738b80886309394b/lean/IvanovVertices/FacetGeometry.lean): `IsPrimitivePolytope` is a property of a set, and `IsFacet` is a maximal proper face. Neither names a row.
+
+| Primitive polytopes in real six-space | Greatest number of vertices |
+| --- | --- |
+| Not affine cubes | 48: [`sixNoncube_isGreatest`](../bridge/IvanovSixBridge/Transfer.lean) |
+| Exactly ten facets | 44: [`sixTenFacets_isGreatest`](../bridge/IvanovSixBridge/Transfer.lean) |
+| All | 64: [`six_isGreatest`](../bridge/IvanovSixBridge/Scope.lean). Exactly the affine cubes with the origin inside attain it: [`isPrimitivePolytope_sixtyFour_iff`](../bridge/IvanovSixBridge/Affine.lean) |
+
+[`Dictionary.lean`](../bridge/IvanovSixBridge/Dictionary.lean) settles the three differences between the two descriptions. Deleting a row of a primitive system makes the body unbounded, so no row follows from the others, none repeats, and the rows correspond one to one to the facets (`irredundant_rows`, `rows_injective`, `encard_facets_body`). Moving an interior point to the origin changes the right-hand sides (`primitive_sub_iff`) and neither count (`recentre_spec`, `encard_extremePoints_translate`). One linear map and a list of functionals cut out the same set (`body_eq_cut`). The bodies of primitive systems are therefore exactly the translates of primitive polytopes (`exists_primitive_iff_translate`), and the sets of attainable vertex counts coincide (`noncubeCounts_eq`, `tenFacetCounts_eq`). Bound and attainment transfer together from `exactSixMaximum` and `exactTenMaximum`.
+
+[`Scope.lean`](../bridge/IvanovSixBridge/Scope.lean) repeats both maxima with faces cut by supporting hyperplanes, as in Ivanov's paper, and shows that a primitive polytope with 48 vertices has exactly eleven facets. In one vocabulary it also states that the bound $2^d$ holds in dimension six and fails in dimension twelve; the failure is a theorem of the high-dimensional package. These are restatements of the bounds of v1.0.0, not new values. No claim about the first failing dimension follows.

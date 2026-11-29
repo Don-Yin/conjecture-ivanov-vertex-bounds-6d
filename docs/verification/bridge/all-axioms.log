@@ -1,0 +1,6 @@
+IvanovSixBridge.Affine: 11 declarations
+IvanovSixBridge.Cube: 7 declarations
+IvanovSixBridge.Dictionary: 23 declarations
+IvanovSixBridge.Scope: 22 declarations
+IvanovSixBridge.Transfer: 20 declarations
+total: 83 declarations; principles used: [Classical.choice, Quot.sound, propext]

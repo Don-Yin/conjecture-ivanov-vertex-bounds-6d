@@ -1,0 +1,3 @@
+'IvanovSixBridge.sixNoncube_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IvanovSixBridge.sixTenFacets_isGreatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IvanovSixBridge.six_holds_twelve_fails' depends on axioms: [propext, Classical.choice, Quot.sound]

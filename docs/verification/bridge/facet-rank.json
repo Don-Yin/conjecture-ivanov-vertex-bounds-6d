@@ -1,0 +1,68 @@
+{
+ "ten rows, 44 vertices": {
+  "rows": 10,
+  "vertices": 44,
+  "matchesFullVertexList": true,
+  "feasible": true,
+  "dimension": 6,
+  "rowFaceDimensions": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "facetsOfDimensionFive": 10,
+  "distinctRowFaces": 10
+ },
+ "eleven rows, 48 vertices": {
+  "rows": 11,
+  "vertices": 48,
+  "matchesFullVertexList": true,
+  "feasible": true,
+  "dimension": 6,
+  "rowFaceDimensions": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "facetsOfDimensionFive": 11,
+  "distinctRowFaces": 11
+ },
+ "cube, twelve rows, 64 vertices": {
+  "rows": 12,
+  "vertices": 64,
+  "matchesFullVertexList": true,
+  "feasible": true,
+  "dimension": 6,
+  "rowFaceDimensions": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "facetsOfDimensionFive": 12,
+  "distinctRowFaces": 12
+ }
+}

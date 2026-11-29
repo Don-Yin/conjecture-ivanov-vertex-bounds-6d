@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "apache-2.0",
   "title": "Sharp vertex bounds for six-dimensional primitive polytopes",
   "creators": [
@@ -8,7 +8,7 @@
       "name": "Don"
     }
   ],
-  "description": "For bounded full-dimensional primitive intersections of halfspaces in real dimension six, Lean proves that the sharp noncube maximum is 48 vertices and the sharp ten-facet maximum is 44. Both statements include attaining examples. The eleven-facet value of 48 already follows from G. Blind and R. Blind (1980). The ten-facet proof bounds the number of vertices without enumerating the 34 combinatorial types counted in 1982.",
+  "description": "Among primitive polytopes in real six-space that are not affine cubes, the largest number of vertices is 48; among those with exactly ten facets it is 44. Both maxima are attained. This version proves the equivalence of the halfspace and geometric statements in Lean: facets are faces of codimension one, and the counts are independent of how the inequalities are presented. With no restriction, the maximum is 64, attained only by affine cubes. The eleven-facet value of 48 already follows from G. Blind and R. Blind (1980). The numerical bounds are unchanged.",
   "keywords": [
     "Lean 4",
     "formal verification",
@@ -17,6 +17,16 @@
     "convex geometry"
   ],
   "related_identifiers": [
+    {
+      "relation": "isIdenticalTo",
+      "identifier": "https://github.com/Don-Yin/conjecture-ivanov-vertex-bounds-6d/releases/tag/v1.1.0",
+      "scheme": "url"
+    },
+    {
+      "relation": "references",
+      "identifier": "https://github.com/Don-Yin/conjecture-ivanov-vertex-counterexamples/tree/e7476494d17c2d1a898c76ef738b80886309394b",
+      "scheme": "url"
+    },
     {
       "relation": "references",
       "identifier": "https://arxiv.org/abs/2607.08944v1",

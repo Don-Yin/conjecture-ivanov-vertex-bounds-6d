@@ -3,6 +3,10 @@
 # its pinned commit, and the commit that triggered the run. The script always comes
 # from this commit (harness/), so a release is judged as published and never supplies
 # its own judge. No cache, artifact or secret is used; the token can only read.
+# The downstream package bridge/ was added after v1.0.0. Each tree declares
+# whether it holds that package: where it is required, its own files in that
+# tree are rebuilt and rechecked as well, and a tree that disagrees with its
+# declaration fails.
 name: verify
 
 on:
@@ -30,9 +34,11 @@ jobs:
           - subject: release
             ref: refs/tags/v1.0.0
             sha: 31db0a14cfbb5c1b9a4dd1a566e45c39891fb9be
+            bridge: absent
           - subject: main
             ref: ${{ github.sha }}
             sha: ${{ github.sha }}
+            bridge: required
     steps:
       - name: Check out the script
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
@@ -48,5 +54,6 @@ jobs:
       - name: Rebuild and recheck
         env:
           EXPECT_SHA: ${{ matrix.sha }}
+          EXPECT_BRIDGE: ${{ matrix.bridge }}
           RUNNER_ENVIRONMENT: ${{ runner.environment }}
         run: bash harness/.github/ci/verify.sh subject

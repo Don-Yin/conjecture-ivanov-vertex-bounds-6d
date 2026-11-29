@@ -1,0 +1,23 @@
+name = "ivanovsixbridge"
+version = "1.1.0"
+defaultTargets = ["IvanovSixBridge"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[require]]
+name = "primitive6d"
+git = "https://github.com/Don-Yin/conjecture-ivanov-vertex-bounds-6d.git"
+rev = "d81a7cbbe8f91bb255dac6e6a0f81eb3d3b4e8f7"
+subDir = "lean"
+
+[[require]]
+name = "ivanovvertices"
+git = "https://github.com/Don-Yin/conjecture-ivanov-vertex-counterexamples.git"
+rev = "e7476494d17c2d1a898c76ef738b80886309394b"
+subDir = "lean"
+
+[[lean_lib]]
+name = "IvanovSixBridge"
