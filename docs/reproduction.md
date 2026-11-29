@@ -1,5 +1,7 @@
 # Check the sharp bounds and both attaining examples
 
+The [Linux verification workflow](../.github/workflows/verify.yml) checks the v1.0.0 tag and the main-branch commit in separate fresh jobs. [Run history](https://github.com/Don-Yin/conjecture-ivanov-vertex-bounds-6d/actions/workflows/verify.yml).
+
 From the repository root, with `elan` on the path:
 
 ```sh
